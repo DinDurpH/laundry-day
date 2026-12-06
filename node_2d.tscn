@@ -1,9 +1,102 @@
-[gd_scene format=3 uid="uid://bufu2837skm62"]
+[gd_scene format=4 uid="uid://bufu2837skm62"]
+
+[ext_resource type="Texture2D" uid="uid://dahjxd31ka73u" path="res://Assets/MainSpriteSheet.png" id="1_wtcfe"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0e48y"]
+texture = ExtResource("1_wtcfe")
+texture_region_size = Vector2i(200, 200)
+20:36/0 = 0
+21:36/0 = 0
+22:36/0 = 0
+23:36/0 = 0
+24:36/0 = 0
+25:36/0 = 0
+26:36/0 = 0
+27:36/0 = 0
+28:36/0 = 0
+29:36/0 = 0
+30:36/0 = 0
+31:36/0 = 0
+32:36/0 = 0
+33:36/0 = 0
+34:36/0 = 0
+35:36/0 = 0
+36:36/0 = 0
+37:36/0 = 0
+38:36/0 = 0
+39:36/0 = 0
+20:37/0 = 0
+21:37/0 = 0
+22:37/0 = 0
+23:37/0 = 0
+24:37/0 = 0
+25:37/0 = 0
+26:37/0 = 0
+27:37/0 = 0
+28:37/0 = 0
+29:37/0 = 0
+30:37/0 = 0
+31:37/0 = 0
+32:37/0 = 0
+33:37/0 = 0
+34:37/0 = 0
+35:37/0 = 0
+36:37/0 = 0
+37:37/0 = 0
+38:37/0 = 0
+39:37/0 = 0
+20:38/0 = 0
+21:38/0 = 0
+22:38/0 = 0
+23:38/0 = 0
+24:38/0 = 0
+25:38/0 = 0
+26:38/0 = 0
+27:38/0 = 0
+28:38/0 = 0
+29:38/0 = 0
+30:38/0 = 0
+31:38/0 = 0
+32:38/0 = 0
+33:38/0 = 0
+34:38/0 = 0
+35:38/0 = 0
+36:38/0 = 0
+37:38/0 = 0
+38:38/0 = 0
+39:38/0 = 0
+20:39/0 = 0
+21:39/0 = 0
+22:39/0 = 0
+23:39/0 = 0
+24:39/0 = 0
+25:39/0 = 0
+26:39/0 = 0
+27:39/0 = 0
+28:39/0 = 0
+29:39/0 = 0
+30:39/0 = 0
+31:39/0 = 0
+32:39/0 = 0
+33:39/0 = 0
+34:39/0 = 0
+35:39/0 = 0
+36:39/0 = 0
+37:39/0 = 0
+38:39/0 = 0
+39:39/0 = 0
+9:9/0 = 0
+8:9/0 = 0
+7:9/0 = 0
+6:9/0 = 0
+5:9/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_0h7n0"]
-tile_size = Vector2i(100, 100)
+tile_size = Vector2i(50, 50)
+sources/1 = SubResource("TileSetAtlasSource_0e48y")
 
 [node name="Node2D" type="Node2D" unique_id=638384257]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=474375962]
+tile_map_data = PackedByteArray("AAD9/wEAAQAIAAkAAAABAP3/AQAIAAkAAAAFAAEAAQAIAAkAAAABAAEAAQAJAAkAAAAFAP3/AQAHAAkAAAD9//3/AQAJAAkAAAABAPn/AQAJAAkAAAD9//X/AQAJAAkAAAAFAPX/AQAJAAkAAAAJAAEAAQAJAAkAAAANAP3/AQAJAAkAAAAJAPn/AQAJAAkAAAANAPX/AQAJAAkAAAD9/wUAAQAJAAkAAAAFAAUAAQAJAAkAAAANAAUAAQAJAAkAAAABAAUAAQAIAAkAAAAJAAUAAQAIAAkAAAANAAEAAQAIAAkAAAAJAP3/AQAGAAkAAAAFAPn/AQAIAAkAAAABAPX/AQAIAAkAAAD9//n/AQAIAAkAAAAJAPX/AQAIAAkAAAANAPn/AQAIAAkAAAD9/wkAAQAIAAkAAAAFAAkAAQAIAAkAAAANAAkAAQAIAAkAAAARAAUAAQAIAAkAAAARAP3/AQAIAAkAAAARAPX/AQAIAAkAAAARAPn/AQAJAAkAAAARAAEAAQAJAAkAAAARAAkAAQAJAAkAAAAJAAkAAQAJAAkAAAABAAkAAQAJAAkAAAA=")
 tile_set = SubResource("TileSet_0h7n0")
