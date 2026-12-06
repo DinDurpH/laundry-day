@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bufu2837skm62"]
+
+[sub_resource type="TileSet" id="TileSet_0h7n0"]
+tile_size = Vector2i(100, 100)
+
+[node name="Node2D" type="Node2D" unique_id=638384257]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=474375962]
+tile_set = SubResource("TileSet_0h7n0")
